@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="دب لطيف مع سماعة طبيب">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9f4f1"/><stop offset="1" stop-color="#cfe8fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <g fill="#fff" opacity=".85">
+    <ellipse cx="110" cy="70" rx="55" ry="22"/><ellipse cx="145" cy="60" rx="38" ry="22"/>
+    <ellipse cx="520" cy="55" rx="50" ry="20"/><ellipse cx="552" cy="46" rx="34" ry="19"/>
+  </g>
+  <g fill="#ff8f70"><path d="M90 200c-14-12-26-22-26-36a16 16 0 0 1 26-12 16 16 0 0 1 26 12c0 14-12 24-26 36z"/></g>
+  <g fill="#ffd166"><rect x="500" y="170" width="16" height="52" rx="5"/><rect x="482" y="188" width="52" height="16" rx="5"/></g>
+  <g fill="#0f9d9a" opacity=".25"><circle cx="40" cy="270" r="60"/><circle cx="600" cy="280" r="70"/></g>
+  <!-- bear -->
+  <g transform="translate(320 70)">
+    <circle cx="-62" cy="12" r="30" fill="#b9814f"/><circle cx="62" cy="12" r="30" fill="#b9814f"/>
+    <circle cx="-62" cy="12" r="16" fill="#e8c39b"/><circle cx="62" cy="12" r="16" fill="#e8c39b"/>
+    <ellipse cx="0" cy="190" rx="95" ry="75" fill="#c98f5a"/>
+    <ellipse cx="0" cy="200" rx="58" ry="52" fill="#f1d3ae"/>
+    <circle cx="0" cy="60" r="78" fill="#c98f5a"/>
+    <ellipse cx="0" cy="82" rx="36" ry="28" fill="#f1d3ae"/>
+    <circle cx="-26" cy="48" r="8" fill="#2b2b2b"/><circle cx="26" cy="48" r="8" fill="#2b2b2b"/>
+    <circle cx="-23" cy="45" r="2.5" fill="#fff"/><circle cx="29" cy="45" r="2.5" fill="#fff"/>
+    <ellipse cx="0" cy="72" rx="9" ry="6" fill="#4a2f1b"/>
+    <path d="M-12 88q12 12 24 0" fill="none" stroke="#4a2f1b" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="-46" cy="76" r="8" fill="#ff8f70" opacity=".5"/><circle cx="46" cy="76" r="8" fill="#ff8f70" opacity=".5"/>
+    <!-- stethoscope -->
+    <path d="M-40 138q-10 50 40 56q50-6 40-56" fill="none" stroke="#0b7a78" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="0" cy="198" r="13" fill="#0f9d9a" stroke="#0b7a78" stroke-width="4"/>
+    <circle cx="-95" cy="170" r="24" fill="#c98f5a"/><circle cx="95" cy="170" r="24" fill="#c98f5a"/>
+    <circle cx="-48" cy="250" r="26" fill="#c98f5a"/><circle cx="48" cy="250" r="26" fill="#c98f5a"/>
+  </g>
+</svg>
